@@ -1,0 +1,13 @@
+{{!
+    Template for the custom welcome block.
+    
+}}
+<div class="container-fluid">
+    <h3>{{#has_user}}{{message}}, {{user_name}}{{/has_user}}</h3>
+    {{#phrase}}
+    <p class="text-muted font-italic">"{{phrase}}"</p>
+    {{/phrase}}
+    {{#date_now}}
+    <pre class="text-muted font-italic float-right">{{date_now}}</pre>
+    {{/date_now}}
+</div>
